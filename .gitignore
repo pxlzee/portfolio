@@ -1,0 +1,20 @@
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependensi dan hasil build, bila nanti ditambahkan
+node_modules/
+dist/
+build/
+.cache/
+
+# Lingkungan lokal
+.env
+.env.*
+!.env.example
+
+# Log
+*.log
+npm-debug.log*
